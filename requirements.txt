@@ -1,1 +1,1 @@
-streamlit openpyxl python-docx google-genai
+openpyxl python-docx google-genai
