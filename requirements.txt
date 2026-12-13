@@ -1,1 +1,1 @@
-streamlit, openpyxl, python-docx, google-genai.
+streamlit openpyxl python-docx google-genai
